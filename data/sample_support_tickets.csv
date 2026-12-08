@@ -1,0 +1,37 @@
+ticket_id,description,category,priority,assigned_team,status
+TKT-1001,User cannot sign in after password reset; MFA prompt loops back to login screen.,,,,open
+TKT-1002,Customer reports duplicate charge of $149.00 on November invoice INV-8821.,,,,open
+TKT-1003,Production dashboard returns 503 Service Unavailable when exporting PDF reports.,,,,open
+TKT-1004,Date range filter on analytics table resets to today whenever pagination page 2 is clicked.,,,,open
+TKT-1005,Enterprise customer requests CSV scheduled email digest every Monday morning.,,,,open
+TKT-1006,New hire SSO account locked out after three failed Okta attempts.,,,,open
+TKT-1007,Need updated W-9 and VAT breakdown added to annual subscription receipt.,,,,open
+TKT-1008,API webhook delivery latency spiked above 30 seconds for EU-West workspace.,,,,open
+TKT-1009,Bulk CSV importer silently drops rows containing non-ASCII characters in task_name.,,,,open
+TKT-1010,Request dark mode theme toggle and keyboard shortcuts in workflow view.,,,,open
+TKT-1011,Admin needs role permissions updated to grant billing viewer access for finance lead.,,,,open
+TKT-1012,Annual plan renewal failed due to expired corporate card; customer wants retry link.,,,,open
+TKT-1013,Mobile Safari layout overlaps sidebar navigation and hides the Approve button.,,,,open
+TKT-1014,Database connection pool exhausted intermittently during peak morning sync.,,,,open
+TKT-1015,Password reset email never arrived for corporate domain user.,Account access,high,Account Support,assigned
+TKT-1016,Overcharged for 12 seats instead of 10 seats on monthly statement.,Billing,high,Billing Support,assigned
+TKT-1017,SSO SAML certificate expired causing workspace login outage.,Technical issue,critical,Technical Support,assigned
+TKT-1018,Exported Excel totals show $0.00 when hourly rate column is decimal.,Bug,medium,Engineering Support,assigned
+TKT-1019,Add Slack notification webhook when high-priority ticket is approved.,Feature request,low,Product Team,assigned
+TKT-1020,Two-factor recovery codes rejected after phone replacement.,Account access,medium,Account Support,resolved
+TKT-1021,Credit memo not applied against October overage invoice.,Billing,medium,Billing Support,resolved
+TKT-1022,Intermittent TLS handshake timeout on ingestion endpoint.,Technical issue,high,Technical Support,resolved
+TKT-1023,Sorting by duration column sorts lexicographically instead of numerically.,Bug,low,Engineering Support,resolved
+TKT-1024,Support custom SLA thresholds per customer tier in reports.,Feature request,low,Product Team,assigned
+TKT-1025,Locked workspace owner account after email domain migration.,Account access,high,Account Support,resolved
+TKT-1026,Requesting prorated refund after downgrading from Pro to Starter.,Billing,medium,Billing Support,resolved
+TKT-1027,Background worker queue stalled on EU-Central cluster.,Technical issue,critical,Technical Support,resolved
+TKT-1028,Tooltip on cost chart displays NaN when employee rate is missing.,Bug,medium,Engineering Support,assigned
+TKT-1029,Allow saving custom filter presets on the ticket queue.,Feature request,low,Product Team,assigned
+TKT-1030,Unable to accept team invitation link; token shows expired immediately.,Account access,medium,Account Support,resolved
+TKT-1031,Tax exemption certificate uploaded but sales tax still charged.,Billing,high,Billing Support,assigned
+TKT-1032,Redis cache failover caused 4-minute API degradation.,Technical issue,high,Technical Support,resolved
+TKT-1033,Duplicate log entry written when double-clicking approve action.,Bug,high,Engineering Support,assigned
+TKT-1034,Provide audit log export in JSONL format for compliance team.,Feature request,medium,Product Team,assigned
+TKT-1035,User removed from workspace still receives daily summary alerts.,Bug,medium,Engineering Support,resolved
+TKT-1036,Payment receipt PDF link returns 404 after invoice number update.,Billing,medium,Billing Support,resolved

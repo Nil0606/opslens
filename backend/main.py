@@ -41,3 +41,14 @@ def health_check() -> dict[str, str]:
     """Simple liveness endpoint."""
     return {"status": "ok"}
 
+
+def start() -> None:
+    """Run the OpsLens FastAPI development server."""
+    import uvicorn
+
+    uvicorn.run("backend.main:app", host="localhost", port=8000, reload=True)
+
+
+if __name__ == "__main__":
+    start()
+

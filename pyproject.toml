@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "opslens"
+version = "0.1.0"
+description = "AI-powered workflow intelligence and support-ticket automation platform."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "fastapi>=0.115.0",
+    "uvicorn>=0.32.0",
+    "sqlalchemy>=2.0.35",
+    "pydantic>=2.9.0",
+    "pydantic-settings>=2.6.0",
+    "pandas>=2.2.3",
+    "plotly>=5.24.0",
+    "streamlit>=1.40.0",
+    "httpx>=0.27.0",
+    "python-dotenv>=1.0.1",
+    "python-multipart>=0.0.12",
+    "langgraph>=0.2.50",
+    "langchain-core>=0.3.20",
+    "mcp>=1.2.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.3.0",
+]
+
+[project.scripts]
+opslens-api = "backend.main:start"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["backend*"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+

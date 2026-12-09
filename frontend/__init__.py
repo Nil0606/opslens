@@ -1,0 +1,2 @@
+"""OpsLens Streamlit frontend package."""
+

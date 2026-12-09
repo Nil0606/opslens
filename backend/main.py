@@ -4,7 +4,7 @@ from contextlib import asynccontextmanager
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
 
-from backend.api import analytics_router, tickets_router
+from backend.api import agents_router, analytics_router, tickets_router
 from backend.database import SessionLocal, init_db, seed_if_empty
 
 
@@ -34,6 +34,7 @@ app.add_middleware(
 
 app.include_router(analytics_router)
 app.include_router(tickets_router)
+app.include_router(agents_router)
 
 
 @app.get("/health")
